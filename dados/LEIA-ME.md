@@ -7,7 +7,12 @@ dados/
   edicao-01/
     barometro-01-2026-10-29.csv
     barometro-01-2026-10-29-resumo-cidades.json
-  edicao-02/            (a partir de 30/11/2026)
+  edicao-02/
+    n2_cobertura.csv
+    n2_fontes_motor_regiao_oficio.csv
+    n2_sobreposicao_por_pergunta.csv
+    n2_comparacao_n1.csv
+    n2_variantes.csv
 ```
 
 Formato: CSV em UTF-8, separado por vírgulas, com cabeçalho. Decimais com ponto (`4.9`). Datas em `AAAA-MM-DD`. Hora de Lisboa.
@@ -81,4 +86,78 @@ Por cidade e ofício há também:
 ## Ficheiros previstos (não publicados ainda)
 
 - **`edicao-01/estabilidade-2026-10-30-31.csv`:** repetição das 30 perguntas a 30 e 31/10, com o mesmo esquema. Mede se cada IA repete as empresas de um dia para o outro. Só sai depois de estar no relatório do site.
-- **`edicao-02/`:** 18 capitais de distrito e 6 ofícios, recolha de 23 a 27/11/2026. O esquema pode ganhar colunas (por exemplo `lingua_pergunta` e `intencao`). Qualquer coluna nova fica descrita aqui antes da release.
+
+## Edição n.º 2 (`edicao-02/`): ficheiros agregados
+
+O n.º 2 só publica **contagens**. Não há linhas por empresa nem códigos de empresa. Regiões: Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve. Santarém conta em Lisboa e Vale do Tejo.
+
+Motores: `Google` (Resumo de IA), `ChatGPT`, `Perplexity` (com sessão, ver o README) e `Copilot` (pesquisa do Bing; só eletricista e remodelações, nas 18 capitais).
+
+Variantes:
+- `base`: pergunta em PT-PT;
+- `quem_pergunta`: em inglês (`en`) ou português do Brasil (`pt-BR`);
+- `intencao`: «barato», «urgente» ou «o melhor».
+
+### `n2_cobertura.csv`
+
+| Coluna | O que é |
+|---|---|
+| `bloco` | Bloco de recolha: `centro-litoral`, `centro-interior-lvt`, `sul`, `variantes` ou `norte`. |
+| `motor` | Motor. |
+| `previstas` | Corridas previstas. |
+| `feitas` | Corridas com resposta lida. |
+| `feitas_sem_resumo_ia` | No Google, pesquisas feitas em que não apareceu Resumo de IA (sem mensagem de erro). |
+| `nao_respondeu` | No Google, pesquisas com «Não é possível gerar um resumo de IA neste momento». Contam como falha, não como ausência de IA. |
+| `bloqueadas` | Corridas que não se fizeram. |
+
+### `n2_fontes_motor_regiao_oficio.csv`
+
+Uma linha por motor × região × ofício × variante.
+- `corridas`: respostas feitas;
+- `empresas`: recomendações;
+- as outras colunas contam as recomendações por `fonte_tipo` (ver acima).
+
+Valores novos em relação ao n.º 1:
+- `ficha_bing`: ficha do Bing Places, só no Copilot;
+- `rede_social`: página de Facebook como única fonte.
+
+### `n2_sobreposicao_por_pergunta.csv`
+
+Perguntas base com Google, ChatGPT e Perplexity. O Copilot fica de fora.
+
+| Coluna | O que é |
+|---|---|
+| `motores` | Quantos motores responderam a essa pergunta (2 ou 3). |
+| `empresas_distintas` | Empresas diferentes nas respostas. |
+| `em_2_motores_ou_mais` | Empresas recomendadas por 2 ou 3 motores. |
+| `nos_3_motores` | Empresas recomendadas pelos 3. |
+
+A igualdade entre empresas é aproximada: usa o nome normalizado, sem acentos nem palavras genéricas como o ofício ou a cidade.
+
+### `n2_comparacao_n1.csv`
+
+Cidades e ofícios do n.º 1 com dados no n.º 2: Aveiro, Leiria, Lisboa e Setúbal × remodelações e eletricista. O Porto não tem perguntas base no n.º 2.
+
+| Coluna | O que é |
+|---|---|
+| `empresas_n2` | Recomendações do motor no n.º 2. |
+| `ja_dadas_pelo_mesmo_motor_29_10` | Quantas o mesmo motor já tinha dado a 29/10. |
+| `ja_dadas_pelo_mesmo_motor_29_31_10` | Quantas o mesmo motor já tinha dado em 29, 30 ou 31/10. As repetições de 30 e 31/10 não estão publicadas como linhas. |
+| `ja_dadas_por_qualquer_motor_29_31_10` | Quantas já tinham sido dadas por qualquer motor em 29–31/10. |
+| `primeira_igual_29_10` | 1 se a empresa em 1.º lugar é a mesma que a 29/10. |
+
+### `n2_variantes.csv`
+
+Uma linha por motor × cidade × variante.
+
+| Coluna | O que é |
+|---|---|
+| `tipo` | `lingua` ou `intencao`. |
+| `valor` | `en`, `pt-BR`, `barato`, `urgente` ou `o melhor`. |
+| `empresas` | Recomendações na variante. |
+| `em_comum_com_base_pt_pt` | Quantas também aparecem na pergunta base em PT-PT, no mesmo motor e na mesma cidade. Fica vazio quando não há base: o Porto e todo o Google de Aveiro e Leiria. |
+| `empresas_base_pt_pt` | Recomendações na pergunta base. |
+| `fonte_site_ou_pagina` | Só na intenção: quantas têm como fonte o site da própria empresa. |
+| `fonte_diretorio` | Só na intenção: quantas vêm de diretórios. |
+
+Cada linha assenta numa só resposta. Somar antes de tirar conclusões.

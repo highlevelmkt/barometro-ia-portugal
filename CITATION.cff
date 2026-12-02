@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Se usar estes dados, cite-os assim. / If you use this dataset, please cite it as below."
 type: dataset
-title: "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 1"
-version: "1.0.0"
-date-released: 2026-10-30
+title: "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2"
+version: "2.0.0"
+date-released: 2026-12-04
 authors:
   - name: "High Level Marketing (HLM)"
     city: "São Domingos de Rana (Cascais)"
@@ -14,16 +14,16 @@ authors:
     given-names: "Vinicius"
     affiliation: "High Level Marketing (HLM)"
 license: CC-BY-4.0
-url: "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10"
+url: "https://www.highlevelmkt.com/relatorios"
 repository-code: "https://github.com/highlevelmkt/barometro-ia-portugal"
-doi: "10.5281/zenodo.23801213"
+doi: "10.5281/zenodo.23801212"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.23801213"
     description: "Edição n.º 1 (v1.0.0) no Zenodo"
   - type: doi
     value: "10.5281/zenodo.23801212"
-    description: "Todas as versões no Zenodo"
+    description: "Todas as versões no Zenodo (o DOI da v2.0.0 é atribuído na release)"
   - type: url
     value: "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10"
     description: "Relatório da edição n.º 1 (fonte principal)"
@@ -36,11 +36,14 @@ keywords:
   - ChatGPT
   - Perplexity
   - Google AI Overviews
+  - Microsoft Copilot
   - Portugal
   - small businesses
 abstract: >-
-  30 perguntas (2 ofícios × 5 cidades portuguesas × 3 motores: ChatGPT,
-  Perplexity e Resumo de IA do Google), sem sessão iniciada, a 29/10/2026,
-  com 94 recomendações. Para cada empresa recomendada, regista a posição e a
-  fonte usada pelo motor; no Google, também o top 3 do mapa local. Os nomes
-  das empresas foram substituídos por códigos anónimos.
+  Edição n.º 2: 332 respostas (de 441 previstas) do Resumo de IA do Google,
+  ChatGPT, Perplexity e Copilot a perguntas sobre 6 ofícios em 13 capitais de
+  distrito portuguesas, recolhidas de 24/11 a 02/12/2026, com variantes por
+  língua e intenção. Ficheiros agregados por motor, região, ofício e pergunta,
+  sem nomes nem códigos de empresas. O Norte ficou de fora por falha na
+  recolha e o Perplexity correu com sessão. A edição n.º 1 (v1.0.0,
+  29/10/2026) tem o DOI 10.5281/zenodo.23801213.

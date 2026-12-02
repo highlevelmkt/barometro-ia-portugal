@@ -1,0 +1,109 @@
+motor,regiao,oficio,variante,corridas,empresas,site_proprio,pagina_servico_cidade,ficha_google,ficha_bing,dados_mapa_sem_fonte,diretorio,listicle,rede_social
+ChatGPT,Alentejo,canalizador,base,3,13,0,0,0,0,9,4,0,0
+ChatGPT,Alentejo,eletricista,base,3,13,3,0,0,0,10,0,0,0
+ChatGPT,Alentejo,limpezas,base,3,13,3,0,1,0,9,0,0,0
+ChatGPT,Alentejo,pintura,base,3,9,2,0,0,0,6,1,0,0
+ChatGPT,Alentejo,remodelações,base,3,9,1,0,1,0,7,0,0,0
+ChatGPT,Alentejo,telhados,base,3,9,1,0,0,0,7,1,0,0
+ChatGPT,Algarve,canalizador,base,1,4,0,0,0,0,4,0,0,0
+ChatGPT,Algarve,eletricista,base,1,5,0,0,0,0,0,5,0,0
+ChatGPT,Algarve,eletricista,quem_pergunta,2,10,0,0,0,0,10,0,0,0
+ChatGPT,Algarve,limpezas,base,1,5,0,0,0,0,5,0,0,0
+ChatGPT,Algarve,pintura,base,1,3,0,0,1,0,2,0,0,0
+ChatGPT,Algarve,remodelações,base,1,3,1,0,0,0,2,0,0,0
+ChatGPT,Algarve,remodelações,quem_pergunta,2,6,0,0,0,0,6,0,0,0
+ChatGPT,Algarve,telhados,base,1,3,0,0,1,0,2,0,0,0
+ChatGPT,Centro,canalizador,base,6,27,2,0,0,0,24,1,0,0
+ChatGPT,Centro,eletricista,base,6,27,0,0,5,0,22,0,0,0
+ChatGPT,Centro,eletricista,intencao,6,26,7,0,0,0,16,3,0,0
+ChatGPT,Centro,limpezas,base,6,27,5,1,0,0,21,0,0,0
+ChatGPT,Centro,pintura,base,6,18,1,0,3,0,13,1,0,0
+ChatGPT,Centro,remodelações,base,6,18,0,0,5,0,13,0,0,0
+ChatGPT,Centro,telhados,base,6,18,0,0,0,0,15,3,0,0
+ChatGPT,Lisboa e Vale do Tejo,canalizador,base,3,13,0,0,3,0,10,0,0,0
+ChatGPT,Lisboa e Vale do Tejo,eletricista,base,3,14,0,0,5,0,9,0,0,0
+ChatGPT,Lisboa e Vale do Tejo,eletricista,intencao,6,23,6,0,0,0,17,0,0,0
+ChatGPT,Lisboa e Vale do Tejo,eletricista,quem_pergunta,2,9,0,0,0,0,4,5,0,0
+ChatGPT,Lisboa e Vale do Tejo,limpezas,base,3,13,2,0,6,0,5,0,0,0
+ChatGPT,Lisboa e Vale do Tejo,pintura,base,3,9,0,0,0,0,9,0,0,0
+ChatGPT,Lisboa e Vale do Tejo,remodelações,base,3,9,0,0,5,0,4,0,0,0
+ChatGPT,Lisboa e Vale do Tejo,remodelações,quem_pergunta,2,6,0,0,0,0,6,0,0,0
+ChatGPT,Lisboa e Vale do Tejo,telhados,base,3,9,1,0,0,0,7,1,0,0
+ChatGPT,Norte,eletricista,intencao,3,12,4,0,0,0,8,0,0,0
+ChatGPT,Norte,eletricista,quem_pergunta,2,10,0,0,0,0,5,5,0,0
+ChatGPT,Norte,remodelações,quem_pergunta,2,6,0,0,0,0,3,3,0,0
+Copilot,Alentejo,eletricista,base,3,8,0,0,0,3,0,5,0,0
+Copilot,Alentejo,remodelações,base,3,9,0,0,0,3,0,6,0,0
+Copilot,Algarve,eletricista,base,1,1,0,0,0,1,0,0,0,0
+Copilot,Algarve,remodelações,base,1,3,0,0,0,2,0,1,0,0
+Copilot,Centro,eletricista,base,6,18,1,0,0,3,0,14,0,0
+Copilot,Centro,remodelações,base,6,18,0,0,0,14,0,4,0,0
+Copilot,Lisboa e Vale do Tejo,eletricista,base,3,12,0,0,0,9,0,3,0,0
+Copilot,Lisboa e Vale do Tejo,remodelações,base,3,9,0,0,0,7,0,2,0,0
+Copilot,Norte,eletricista,base,5,17,0,0,0,12,0,5,0,0
+Copilot,Norte,remodelações,base,5,13,0,0,0,9,0,4,0,0
+Google,Alentejo,canalizador,base,3,17,9,0,0,0,4,4,0,0
+Google,Alentejo,eletricista,base,3,12,6,0,0,0,5,1,0,0
+Google,Alentejo,limpezas,base,3,14,10,0,0,0,1,0,0,3
+Google,Alentejo,pintura,base,3,9,2,0,0,0,3,3,0,1
+Google,Alentejo,remodelações,base,3,9,3,0,0,0,6,0,0,0
+Google,Alentejo,telhados,base,3,9,2,0,0,0,3,3,0,1
+Google,Algarve,canalizador,base,1,5,4,0,0,0,1,0,0,0
+Google,Algarve,eletricista,base,1,9,1,0,0,0,1,7,0,0
+Google,Algarve,eletricista,quem_pergunta,2,13,0,2,0,0,4,6,0,1
+Google,Algarve,limpezas,base,1,5,2,0,0,0,1,1,0,1
+Google,Algarve,pintura,base,1,3,3,0,0,0,0,0,0,0
+Google,Algarve,remodelações,base,1,3,0,0,0,0,3,0,0,0
+Google,Algarve,remodelações,quem_pergunta,2,6,0,1,3,0,2,0,0,0
+Google,Centro,canalizador,base,2,5,1,1,0,0,1,2,0,0
+Google,Centro,eletricista,base,4,19,6,0,3,0,8,0,0,2
+Google,Centro,eletricista,intencao,6,22,12,5,1,0,4,0,0,0
+Google,Centro,limpezas,base,2,10,8,0,0,0,2,0,0,0
+Google,Centro,pintura,base,2,3,0,0,0,0,2,1,0,0
+Google,Centro,remodelações,base,2,6,1,0,0,0,4,0,0,1
+Google,Centro,telhados,base,6,18,2,2,5,0,5,2,0,2
+Google,Lisboa e Vale do Tejo,canalizador,base,3,17,10,0,0,0,4,2,0,1
+Google,Lisboa e Vale do Tejo,eletricista,base,3,17,2,1,2,0,2,10,0,0
+Google,Lisboa e Vale do Tejo,eletricista,intencao,6,21,7,8,0,0,3,3,0,0
+Google,Lisboa e Vale do Tejo,eletricista,quem_pergunta,2,7,5,0,0,0,1,0,1,0
+Google,Lisboa e Vale do Tejo,limpezas,base,3,16,9,0,0,0,2,4,0,1
+Google,Lisboa e Vale do Tejo,pintura,base,3,8,3,0,0,0,3,2,0,0
+Google,Lisboa e Vale do Tejo,remodelações,base,3,9,1,0,2,0,1,5,0,0
+Google,Lisboa e Vale do Tejo,remodelações,quem_pergunta,2,6,2,0,3,0,0,0,1,0
+Google,Lisboa e Vale do Tejo,telhados,base,3,6,3,0,0,0,3,0,0,0
+Google,Norte,eletricista,intencao,3,11,6,5,0,0,0,0,0,0
+Google,Norte,eletricista,quem_pergunta,2,10,5,4,0,0,1,0,0,0
+Google,Norte,remodelações,quem_pergunta,2,6,1,0,1,0,3,0,1,0
+Perplexity,Alentejo,canalizador,base,3,19,4,6,0,0,0,9,0,0
+Perplexity,Alentejo,eletricista,base,3,14,6,1,0,0,0,7,0,0
+Perplexity,Alentejo,limpezas,base,3,14,9,5,0,0,0,0,0,0
+Perplexity,Alentejo,pintura,base,3,9,1,2,0,0,0,6,0,0
+Perplexity,Alentejo,remodelações,base,3,10,3,3,0,0,0,4,0,0
+Perplexity,Alentejo,telhados,base,3,7,3,2,0,0,0,2,0,0
+Perplexity,Algarve,canalizador,base,1,5,1,1,0,0,0,2,0,1
+Perplexity,Algarve,eletricista,base,1,4,0,0,0,0,0,3,0,1
+Perplexity,Algarve,eletricista,quem_pergunta,2,8,0,4,0,0,0,4,0,0
+Perplexity,Algarve,limpezas,base,1,5,0,2,0,0,0,3,0,0
+Perplexity,Algarve,pintura,base,1,3,0,2,0,0,0,1,0,0
+Perplexity,Algarve,remodelações,base,1,3,3,0,0,0,0,0,0,0
+Perplexity,Algarve,remodelações,quem_pergunta,2,6,0,0,0,0,0,6,0,0
+Perplexity,Algarve,telhados,base,1,3,0,2,0,0,0,1,0,0
+Perplexity,Centro,canalizador,base,6,36,23,0,0,0,0,13,0,0
+Perplexity,Centro,eletricista,base,6,37,23,0,0,0,0,13,0,1
+Perplexity,Centro,eletricista,intencao,6,16,10,2,0,0,0,4,0,0
+Perplexity,Centro,limpezas,base,6,33,31,0,0,0,0,2,0,0
+Perplexity,Centro,pintura,base,6,20,9,0,0,0,0,11,0,0
+Perplexity,Centro,remodelações,base,6,21,20,0,0,0,0,1,0,0
+Perplexity,Centro,telhados,base,6,18,7,0,0,0,0,11,0,0
+Perplexity,Lisboa e Vale do Tejo,canalizador,base,3,15,3,7,0,0,0,2,3,0
+Perplexity,Lisboa e Vale do Tejo,eletricista,base,3,17,8,3,0,0,0,4,1,1
+Perplexity,Lisboa e Vale do Tejo,eletricista,intencao,6,17,3,7,0,0,0,4,3,0
+Perplexity,Lisboa e Vale do Tejo,eletricista,quem_pergunta,2,8,4,3,0,0,0,0,1,0
+Perplexity,Lisboa e Vale do Tejo,limpezas,base,3,20,9,1,0,0,0,7,3,0
+Perplexity,Lisboa e Vale do Tejo,pintura,base,3,9,3,1,0,0,0,4,1,0
+Perplexity,Lisboa e Vale do Tejo,remodelações,base,3,9,6,1,0,0,0,0,2,0
+Perplexity,Lisboa e Vale do Tejo,remodelações,quem_pergunta,2,6,3,0,0,0,0,1,2,0
+Perplexity,Lisboa e Vale do Tejo,telhados,base,3,9,3,6,0,0,0,0,0,0
+Perplexity,Norte,eletricista,intencao,3,8,2,3,0,0,0,0,3,0
+Perplexity,Norte,eletricista,quem_pergunta,2,8,0,1,0,0,0,0,7,0
+Perplexity,Norte,remodelações,quem_pergunta,2,6,0,1,0,0,0,3,2,0

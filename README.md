@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23801213.svg)](https://doi.org/10.5281/zenodo.23801213)
 
-Dados abertos de um estudo da High Level Marketing (HLM). Quando alguém pede a uma IA uma empresa local, que empresas lhe aparecem? E de onde vem cada nome? Medimos isso no ChatGPT, no Perplexity e no Resumo de IA do Google, em cidades portuguesas.
+Dados abertos de um estudo da High Level Marketing (HLM). Quando alguém pede a uma IA uma empresa local, que empresas lhe aparecem? E de onde vem cada nome? Medimos isso no ChatGPT, no Perplexity, no Resumo de IA do Google e, desde o n.º 2, no Copilot (pesquisa do Bing), em cidades portuguesas.
 
 - **Relatório (fonte principal):** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
 - **DOI (Zenodo):** [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
@@ -21,7 +21,23 @@ Recolha a 29/10/2026, das 17:29 às 17:43 (hora de Lisboa). Foram 30 perguntas, 
 - **A página local conta.** Em 61 recomendações a fonte era uma página web. Em 40 delas (66 %) era uma página sobre aquele serviço naquela cidade.
 - **O Resumo de IA já é a regra.** Apareceu nas 10 pesquisas feitas no Google. Só 4 das 34 recomendações do Resumo (12 %) estavam no top 3 do mapa local da mesma pesquisa.
 
-## Método
+## Edição n.º 2: o essencial
+
+Recolha de 24 a 28/11/2026 às 17:30 (Google, ChatGPT e Copilot, sem sessão) e a 02/12/2026 (Perplexity, com sessão; ver «Limites»). Cobre **13 capitais de distrito** e **6 ofícios**: remodelações, eletricista, canalizador, pintura, telhados e limpezas. Há também variantes por língua (inglês, português do Brasil) e por intenção («barato», «urgente», «o melhor»).
+
+- **Respostas:** 332 de 441 corridas previstas, com 1261 recomendações.
+  - Faltam as 5 capitais do Norte (90 corridas), porque a recolha falhou.
+  - Há 19 pesquisas do Google sem resposta («Tente mais tarde»).
+- **As IAs concordam um pouco mais, mas pouco.** Cerca de 1 em 6 empresas (18 %) aparece em mais de um motor na mesma pergunta, e cerca de 1 em 30 (4 %) nos três. No n.º 1 era cerca de 1 em 10, e nenhuma nos três. No Alentejo a concordância chega a cerca de 3 em 10.
+- **O ChatGPT quase não muda.** Nas perguntas repetidas do n.º 1, cerca de 9 em 10 empresas que recomendou em Novembro já as tinha recomendado no fim de Outubro.
+- **O ChatGPT já recomenda empresas com nota baixa nas cidades pequenas.** Cerca de 1 em 4 recomendações tem nota abaixo de 4,5. Nas cidades do n.º 1 é cerca de 1 em 25.
+- **O Perplexity sem conta deixou de responder.** Falhou as 105 perguntas feitas sem sessão. Com conta, cerca de metade das fontes que consulta são diretórios de orçamentos.
+- **O Copilot vive de fichas do Bing e de diretórios** (58 % e 41 %). Citou o site de uma empresa só 1 vez em 108.
+- **«Urgente» muda as respostas.** No ChatGPT, a pergunta com «urgente» leva-o a citar o site da própria empresa em cerca de 6 em 10 recomendações. Na pergunta normal quase nunca o faz.
+
+Os ficheiros do n.º 2 são **agregados**, por motor, região, ofício e pergunta. Não há uma linha por empresa.
+
+## Método (n.º 1)
 
 | | |
 |---|---|
@@ -39,6 +55,11 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 |---|---|
 | `dados/edicao-01/barometro-01-2026-10-29.csv` | Uma linha por empresa recomendada (94) e por lugar no top 3 do mapa do Google (27). |
 | `dados/edicao-01/barometro-01-2026-10-29-resumo-cidades.json` | Totais por cidade, ofício e motor. |
+| `dados/edicao-02/n2_cobertura.csv` | Corridas previstas, feitas, sem resposta e bloqueadas, por bloco e motor. |
+| `dados/edicao-02/n2_fontes_motor_regiao_oficio.csv` | Recomendações por tipo de fonte, por motor, região, ofício e variante. |
+| `dados/edicao-02/n2_sobreposicao_por_pergunta.csv` | Empresas distintas e empresas recomendadas por 2 ou 3 motores, por cidade e ofício. |
+| `dados/edicao-02/n2_comparacao_n1.csv` | Nas cidades do n.º 1: quantas empresas de Novembro já tinham sido recomendadas em 29–31/10. |
+| `dados/edicao-02/n2_variantes.csv` | Língua e intenção: empresas em comum com a pergunta base e tipo de fonte. |
 
 ## Limites
 
@@ -49,18 +70,37 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 - **86 ou 85 empresas.** O relatório fala em 86 empresas: é a soma das empresas distintas em cada cidade e ofício. O CSV tem 85 códigos, porque uma empresa de Aveiro foi recomendada nos dois ofícios e tem o mesmo código nos dois.
 - **Um cliente da HLM.** Uma das 94 recomendações é de um cliente da HLM, e isso não teve qualquer efeito na recolha.
 
+### Limites do n.º 2
+
+- **Faltam o Norte, o Gemini e o Meta AI.**
+  - As 5 capitais do Norte (Braga, Bragança, Porto, Viana do Castelo e Vila Real) ficaram sem Google, ChatGPT e Perplexity. Só o Copilot e as variantes do Porto as cobrem.
+  - O Gemini e o Meta AI não chegaram a correr.
+- **O Perplexity correu com sessão.**
+  - Sem sessão, deixou de responder a partir de 24/11. As 105 perguntas foram refeitas a 02/12, com uma conta gratuita.
+  - No n.º 1 correu sem sessão. Por isso, a comparação directa do Perplexity entre edições tem esta ressalva.
+- **O Google ficou sem resposta em 19 pesquisas** («Tente mais tarde»), 18 delas a 24/11. Contam como sem resposta, e não como «sem IA nesta cidade».
+- **Contagens aproximadas.** A sobreposição entre motores e a comparação com o n.º 1 usam o nome normalizado das empresas.
+- **Datas diferentes.**
+  - O Perplexity é de 02/12, entre 6 e 8 dias depois dos outros motores.
+  - A base em português de Portugal das variantes é de outro dia.
+- **Clientes da HLM.** Há clientes da HLM entre as empresas recomendadas, sobretudo em Setúbal, e isso não teve qualquer efeito na recolha.
+
 ## Edições
 
 | Edição | Recolha | Estado |
 |---|---|---|
 | n.º 1 | 29/10/2026 | publicada (`v1.0.0`) |
-| n.º 2 | 23–27/11/2026 | prevista para 30/11/2026 |
+| n.º 2 | 24/11–02/12/2026 | preparada (`v2.0.0`), por publicar |
 
 Cada edição sai numa release com o número da versão. As correcções ficam descritas na release e nunca apagam a versão anterior.
 
 ## Como citar
 
 > High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 1* [Conjunto de dados]. Recolha de 29/10/2026. Zenodo. https://doi.org/10.5281/zenodo.23801213
+
+Edição n.º 2 (o DOI é atribuído pelo Zenodo na release `v2.0.0`):
+
+> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 02/12/2026. Zenodo.
 
 Também em `CITATION.cff` (botão «Cite this repository» do GitHub).
 
@@ -73,3 +113,5 @@ Jornalistas e investigadores: https://www.highlevelmkt.com/imprensa · geral@hig
 ## English summary
 
 Open data from the HLM Barometer, a study of which local businesses ChatGPT, Perplexity and Google's AI Overviews recommend in Portuguese cities. Edition 1 covers electricians and home renovation in Lisbon, Setúbal, Leiria, Porto and Aveiro: 30 logged-out queries on 29 Oct 2026, with 94 recommendations. Only 8 recommended businesses (9%) were named by two engines for the same query, and none by all three. Each engine relied on a different source: service-and-city pages for Google, map listings for ChatGPT and quote directories for Perplexity. Business names are replaced by anonymous IDs. Licence: CC BY 4.0. DOI: 10.5281/zenodo.23801213. Full report (Portuguese): https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
+
+Edition 2 (v2.0.0) covers 13 district capitals and 6 trades (renovation, electrician, plumber, painting, roofing, cleaning) in Google AI Overviews, ChatGPT, Perplexity and Copilot, collected 24 Nov to 2 Dec 2026. It has 332 answers and 1,261 recommendations. The North region is missing because collection failed there. About 1 in 6 businesses was named by more than one engine, and about 1 in 30 by all three. ChatGPT barely changed in a month. Perplexity stopped answering logged-out users and was run with a free account. Edition 2 files are aggregates only.

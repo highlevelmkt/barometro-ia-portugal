@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
-  "title": "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 1",
-  "description": "30 consultas (2 ofícios × 5 cidades portuguesas × 3 motores: ChatGPT, Perplexity e Resumo de IA do Google), sem sessão iniciada, a 29/10/2026. Para cada empresa recomendada, regista a fonte usada pelo motor. Os nomes das empresas foram substituídos por códigos anónimos. Relatório: https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10",
+  "title": "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2",
+  "description": "Edição n.º 2: 332 respostas (de 441 previstas) do Resumo de IA do Google, ChatGPT, Perplexity e Copilot (pesquisa do Bing) a perguntas sobre 6 ofícios (remodelações, eletricista, canalizador, pintura, telhados, limpezas) em 13 capitais de distrito portuguesas, recolhidas de 24/11 a 02/12/2026, com variantes por língua (EN, PT-BR) e intenção (barato, urgente, o melhor). Ficheiros agregados por motor, região, ofício e pergunta, sem nomes nem códigos de empresas. Limites: o Norte ficou de fora por falha na recolha; o Perplexity correu com sessão (no n.º 1, sem sessão); 19 pesquisas do Google sem resposta. Edição n.º 1 (v1.0.0): https://doi.org/10.5281/zenodo.23801213",
   "creators": [
     {
       "name": "Oliveira, Vinicius",
@@ -16,6 +16,7 @@
     "ChatGPT",
     "Perplexity",
     "Google AI Overviews",
+    "Microsoft Copilot",
     "Portugal",
     "small businesses",
     "open data"
@@ -25,6 +26,14 @@
       "identifier": "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10",
       "relation": "isDocumentedBy",
       "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.23801213",
+      "relation": "isNewVersionOf",
+      "resource_type": "dataset",
+      "scheme": "doi"
     }
-  ]
+  ],
+  "version": "2.0.0",
+  "publication_date": "2026-12-04"
 }

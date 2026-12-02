@@ -1,0 +1,79 @@
+regiao,cidade,oficio,motores,empresas_distintas,em_2_motores_ou_mais,nos_3_motores
+Alentejo,Beja,canalizador,3,16,3,1
+Alentejo,Beja,eletricista,3,9,4,2
+Alentejo,Beja,limpezas,3,10,5,0
+Alentejo,Beja,pintura,3,8,1,0
+Alentejo,Beja,remodelações,3,8,1,0
+Alentejo,Beja,telhados,3,6,3,0
+Alentejo,Portalegre,canalizador,3,11,1,0
+Alentejo,Portalegre,eletricista,3,7,3,1
+Alentejo,Portalegre,limpezas,3,9,1,1
+Alentejo,Portalegre,pintura,3,7,2,0
+Alentejo,Portalegre,remodelações,3,7,2,0
+Alentejo,Portalegre,telhados,3,6,1,0
+Alentejo,Évora,canalizador,3,11,3,1
+Alentejo,Évora,eletricista,3,8,4,1
+Alentejo,Évora,limpezas,3,7,6,2
+Alentejo,Évora,pintura,3,8,1,0
+Alentejo,Évora,remodelações,3,9,1,0
+Alentejo,Évora,telhados,3,7,2,0
+Algarve,Faro,canalizador,3,12,2,0
+Algarve,Faro,eletricista,3,15,3,0
+Algarve,Faro,limpezas,3,11,3,1
+Algarve,Faro,pintura,3,8,1,0
+Algarve,Faro,remodelações,3,8,1,0
+Algarve,Faro,telhados,2,6,0,0
+Centro,Aveiro,canalizador,2,9,1,0
+Centro,Aveiro,eletricista,2,9,2,0
+Centro,Aveiro,limpezas,2,10,0,0
+Centro,Aveiro,pintura,2,5,1,0
+Centro,Aveiro,remodelações,2,7,0,0
+Centro,Aveiro,telhados,3,8,1,0
+Centro,Castelo Branco,canalizador,3,11,2,1
+Centro,Castelo Branco,eletricista,3,11,2,0
+Centro,Castelo Branco,limpezas,3,3,2,0
+Centro,Castelo Branco,pintura,3,8,1,0
+Centro,Castelo Branco,remodelações,3,7,2,0
+Centro,Castelo Branco,telhados,3,8,1,0
+Centro,Coimbra,canalizador,2,9,1,0
+Centro,Coimbra,eletricista,2,11,0,0
+Centro,Coimbra,limpezas,2,12,1,0
+Centro,Coimbra,pintura,2,5,1,0
+Centro,Coimbra,remodelações,2,8,0,0
+Centro,Coimbra,telhados,3,7,2,0
+Centro,Guarda,canalizador,3,7,2,0
+Centro,Guarda,eletricista,3,13,1,0
+Centro,Guarda,limpezas,3,8,4,1
+Centro,Guarda,pintura,3,8,0,0
+Centro,Guarda,remodelações,3,8,1,0
+Centro,Guarda,telhados,3,9,0,0
+Centro,Leiria,canalizador,2,13,0,0
+Centro,Leiria,eletricista,3,13,4,1
+Centro,Leiria,limpezas,2,9,2,0
+Centro,Leiria,pintura,2,6,0,0
+Centro,Leiria,remodelações,2,6,0,0
+Centro,Leiria,telhados,3,8,1,0
+Centro,Viseu,canalizador,2,8,2,0
+Centro,Viseu,eletricista,3,13,3,0
+Centro,Viseu,limpezas,2,10,2,0
+Centro,Viseu,pintura,2,6,0,0
+Centro,Viseu,remodelações,2,6,0,0
+Centro,Viseu,telhados,3,6,3,0
+Lisboa e Vale do Tejo,Lisboa,canalizador,3,8,1,1
+Lisboa e Vale do Tejo,Lisboa,eletricista,3,11,3,2
+Lisboa e Vale do Tejo,Lisboa,limpezas,3,13,3,2
+Lisboa e Vale do Tejo,Lisboa,pintura,3,7,2,0
+Lisboa e Vale do Tejo,Lisboa,remodelações,3,8,1,0
+Lisboa e Vale do Tejo,Lisboa,telhados,3,9,0,0
+Lisboa e Vale do Tejo,Santarém,canalizador,3,12,1,0
+Lisboa e Vale do Tejo,Santarém,eletricista,3,15,1,0
+Lisboa e Vale do Tejo,Santarém,limpezas,3,11,3,1
+Lisboa e Vale do Tejo,Santarém,pintura,3,7,1,1
+Lisboa e Vale do Tejo,Santarém,remodelações,3,5,2,1
+Lisboa e Vale do Tejo,Santarém,telhados,3,6,0,0
+Lisboa e Vale do Tejo,Setúbal,canalizador,3,10,2,1
+Lisboa e Vale do Tejo,Setúbal,eletricista,3,15,1,0
+Lisboa e Vale do Tejo,Setúbal,limpezas,3,12,2,2
+Lisboa e Vale do Tejo,Setúbal,pintura,3,6,2,0
+Lisboa e Vale do Tejo,Setúbal,remodelações,3,9,0,0
+Lisboa e Vale do Tejo,Setúbal,telhados,3,7,1,1

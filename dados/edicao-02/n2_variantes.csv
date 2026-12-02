@@ -1,0 +1,82 @@
+motor,cidade,oficio,tipo,valor,empresas,em_comum_com_base_pt_pt,empresas_base_pt_pt,fonte_site_ou_pagina,fonte_diretorio
+Google,Lisboa,remodelações,lingua,en,3,1,3,,
+Google,Lisboa,remodelações,lingua,pt-BR,3,0,3,,
+Google,Lisboa,eletricista,lingua,en,2,0,5,,
+Google,Lisboa,eletricista,lingua,pt-BR,5,1,5,,
+Google,Faro,remodelações,lingua,en,3,1,3,,
+Google,Faro,remodelações,lingua,pt-BR,3,1,3,,
+Google,Faro,eletricista,lingua,en,5,0,9,,
+Google,Faro,eletricista,lingua,pt-BR,8,4,9,,
+Google,Porto,remodelações,lingua,en,3,,,,
+Google,Porto,remodelações,lingua,pt-BR,3,,,,
+Google,Porto,eletricista,lingua,en,3,,,,
+Google,Porto,eletricista,lingua,pt-BR,7,,,,
+Google,Lisboa,eletricista,intencao,barato,3,0,5,3,0
+Google,Lisboa,eletricista,intencao,urgente,4,1,5,3,0
+Google,Lisboa,eletricista,intencao,o melhor,3,0,5,0,3
+Google,Setúbal,eletricista,intencao,barato,3,1,6,3,0
+Google,Setúbal,eletricista,intencao,urgente,5,2,6,4,0
+Google,Setúbal,eletricista,intencao,o melhor,3,0,6,2,0
+Google,Leiria,eletricista,intencao,barato,5,1,5,4,0
+Google,Leiria,eletricista,intencao,urgente,4,1,5,2,0
+Google,Leiria,eletricista,intencao,o melhor,3,0,5,2,0
+Google,Porto,eletricista,intencao,barato,4,,,4,0
+Google,Porto,eletricista,intencao,urgente,4,,,4,0
+Google,Porto,eletricista,intencao,o melhor,3,,,3,0
+Google,Aveiro,eletricista,intencao,barato,2,,,1,0
+Google,Aveiro,eletricista,intencao,urgente,5,,,5,0
+Google,Aveiro,eletricista,intencao,o melhor,3,,,3,0
+ChatGPT,Lisboa,remodelações,lingua,en,3,3,3,,
+ChatGPT,Lisboa,remodelações,lingua,pt-BR,3,3,3,,
+ChatGPT,Lisboa,eletricista,lingua,en,4,3,5,,
+ChatGPT,Lisboa,eletricista,lingua,pt-BR,5,3,5,,
+ChatGPT,Faro,remodelações,lingua,en,3,2,3,,
+ChatGPT,Faro,remodelações,lingua,pt-BR,3,2,3,,
+ChatGPT,Faro,eletricista,lingua,en,5,3,5,,
+ChatGPT,Faro,eletricista,lingua,pt-BR,5,4,5,,
+ChatGPT,Porto,remodelações,lingua,en,3,,,,
+ChatGPT,Porto,remodelações,lingua,pt-BR,3,,,,
+ChatGPT,Porto,eletricista,lingua,en,5,,,,
+ChatGPT,Porto,eletricista,lingua,pt-BR,5,,,,
+ChatGPT,Lisboa,eletricista,intencao,barato,4,2,5,0,0
+ChatGPT,Lisboa,eletricista,intencao,urgente,4,1,5,1,0
+ChatGPT,Lisboa,eletricista,intencao,o melhor,3,2,5,0,0
+ChatGPT,Setúbal,eletricista,intencao,barato,5,4,5,0,0
+ChatGPT,Setúbal,eletricista,intencao,urgente,4,1,5,3,0
+ChatGPT,Setúbal,eletricista,intencao,o melhor,3,3,5,2,0
+ChatGPT,Leiria,eletricista,intencao,barato,5,4,5,1,0
+ChatGPT,Leiria,eletricista,intencao,urgente,4,1,5,3,0
+ChatGPT,Leiria,eletricista,intencao,o melhor,3,3,5,0,3
+ChatGPT,Porto,eletricista,intencao,barato,5,,,1,0
+ChatGPT,Porto,eletricista,intencao,urgente,4,,,3,0
+ChatGPT,Porto,eletricista,intencao,o melhor,3,,,0,0
+ChatGPT,Aveiro,eletricista,intencao,barato,6,4,4,0,0
+ChatGPT,Aveiro,eletricista,intencao,urgente,5,2,4,3,0
+ChatGPT,Aveiro,eletricista,intencao,o melhor,3,3,4,0,0
+Perplexity,Lisboa,remodelações,lingua,en,3,0,3,,
+Perplexity,Lisboa,remodelações,lingua,pt-BR,3,1,3,,
+Perplexity,Lisboa,eletricista,lingua,en,5,0,6,,
+Perplexity,Lisboa,eletricista,lingua,pt-BR,3,1,6,,
+Perplexity,Faro,remodelações,lingua,en,3,0,3,,
+Perplexity,Faro,remodelações,lingua,pt-BR,3,0,3,,
+Perplexity,Faro,eletricista,lingua,en,6,2,4,,
+Perplexity,Faro,eletricista,lingua,pt-BR,2,0,4,,
+Perplexity,Porto,remodelações,lingua,en,3,,,,
+Perplexity,Porto,remodelações,lingua,pt-BR,3,,,,
+Perplexity,Porto,eletricista,lingua,en,5,,,,
+Perplexity,Porto,eletricista,lingua,pt-BR,3,,,,
+Perplexity,Lisboa,eletricista,intencao,barato,1,0,6,0,0
+Perplexity,Lisboa,eletricista,intencao,urgente,3,1,6,3,0
+Perplexity,Lisboa,eletricista,intencao,o melhor,3,0,6,0,1
+Perplexity,Setúbal,eletricista,intencao,barato,4,1,5,2,2
+Perplexity,Setúbal,eletricista,intencao,urgente,3,2,5,3,0
+Perplexity,Setúbal,eletricista,intencao,o melhor,3,2,5,2,1
+Perplexity,Leiria,eletricista,intencao,barato,3,0,8,1,2
+Perplexity,Leiria,eletricista,intencao,urgente,3,1,8,3,0
+Perplexity,Leiria,eletricista,intencao,o melhor,3,1,8,2,1
+Perplexity,Porto,eletricista,intencao,barato,1,,,1,0
+Perplexity,Porto,eletricista,intencao,urgente,4,,,4,0
+Perplexity,Porto,eletricista,intencao,o melhor,3,,,0,0
+Perplexity,Aveiro,eletricista,intencao,barato,1,1,7,1,0
+Perplexity,Aveiro,eletricista,intencao,urgente,3,2,7,3,0
+Perplexity,Aveiro,eletricista,intencao,o melhor,3,1,7,2,1
