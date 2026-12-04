@@ -123,7 +123,7 @@ Valores novos em relação ao n.º 1:
 
 ### `n2_sobreposicao_por_pergunta.csv`
 
-Perguntas base com Google, ChatGPT e Perplexity. O Copilot fica de fora.
+Perguntas base com Google, ChatGPT e Perplexity. O Copilot fica de fora. O Norte também, porque só tem ChatGPT.
 
 | Coluna | O que é |
 |---|---|
@@ -136,7 +136,7 @@ A igualdade entre empresas é aproximada: usa o nome normalizado, sem acentos ne
 
 ### `n2_comparacao_n1.csv`
 
-Cidades e ofícios do n.º 1 com dados no n.º 2: Aveiro, Leiria, Lisboa e Setúbal × remodelações e eletricista. O Porto não tem perguntas base no n.º 2.
+Cidades e ofícios do n.º 1 com dados no n.º 2: Aveiro, Leiria, Lisboa, Setúbal e Porto × remodelações e eletricista. O Porto só tem ChatGPT (04/12); não tem perguntas base no Google nem no Perplexity.
 
 | Coluna | O que é |
 |---|---|

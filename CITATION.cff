@@ -40,10 +40,11 @@ keywords:
   - Portugal
   - small businesses
 abstract: >-
-  Edição n.º 2: 332 respostas (de 441 previstas) do Resumo de IA do Google,
-  ChatGPT, Perplexity e Copilot a perguntas sobre 6 ofícios em 13 capitais de
-  distrito portuguesas, recolhidas de 24/11 a 02/12/2026, com variantes por
-  língua e intenção. Ficheiros agregados por motor, região, ofício e pergunta,
-  sem nomes nem códigos de empresas. O Norte ficou de fora por falha na
-  recolha e o Perplexity correu com sessão. A edição n.º 1 (v1.0.0,
+  Edição n.º 2: 362 respostas (de 441 previstas) do Resumo de IA do Google,
+  ChatGPT, Perplexity e Copilot a perguntas sobre 6 ofícios em capitais de
+  distrito portuguesas (18 no ChatGPT e no Copilot, 13 no Google e no
+  Perplexity), recolhidas de 24/11 a 04/12/2026, com variantes por língua e
+  intenção. Ficheiros agregados por motor, região, ofício e pergunta, sem
+  nomes nem códigos de empresas. No Norte só há ChatGPT e Copilot, por falha
+  na recolha, e o Perplexity correu com sessão. A edição n.º 1 (v1.0.0,
   29/10/2026) tem o DOI 10.5281/zenodo.23801213.

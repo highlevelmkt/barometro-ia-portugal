@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2",
-  "description": "Edição n.º 2: 332 respostas (de 441 previstas) do Resumo de IA do Google, ChatGPT, Perplexity e Copilot (pesquisa do Bing) a perguntas sobre 6 ofícios (remodelações, eletricista, canalizador, pintura, telhados, limpezas) em 13 capitais de distrito portuguesas, recolhidas de 24/11 a 02/12/2026, com variantes por língua (EN, PT-BR) e intenção (barato, urgente, o melhor). Ficheiros agregados por motor, região, ofício e pergunta, sem nomes nem códigos de empresas. Limites: o Norte ficou de fora por falha na recolha; o Perplexity correu com sessão (no n.º 1, sem sessão); 19 pesquisas do Google sem resposta. Edição n.º 1 (v1.0.0): https://doi.org/10.5281/zenodo.23801213",
+  "description": "Edição n.º 2: 362 respostas (de 441 previstas) do Resumo de IA do Google, ChatGPT, Perplexity e Copilot (pesquisa do Bing) a perguntas sobre 6 ofícios (remodelações, eletricista, canalizador, pintura, telhados, limpezas) em capitais de distrito portuguesas (18 no ChatGPT e no Copilot, 13 no Google e no Perplexity), recolhidas de 24/11 a 04/12/2026, com variantes por língua (EN, PT-BR) e intenção (barato, urgente, o melhor). Ficheiros agregados por motor, região, ofício e pergunta, sem nomes nem códigos de empresas. Limites: no Norte só há ChatGPT e Copilot (o Google bloqueou o IP e o Perplexity pediu registo); o Perplexity correu com sessão (no n.º 1, sem sessão); 19 pesquisas do Google sem resposta. Edição n.º 1 (v1.0.0): https://doi.org/10.5281/zenodo.23801213",
   "creators": [
     {
       "name": "Oliveira, Vinicius",
