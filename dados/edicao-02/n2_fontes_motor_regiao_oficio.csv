@@ -77,9 +77,15 @@ Google,Lisboa e Vale do Tejo,pintura,base,3,8,3,0,0,0,3,2,0,0
 Google,Lisboa e Vale do Tejo,remodelações,base,3,9,1,0,2,0,1,5,0,0
 Google,Lisboa e Vale do Tejo,remodelações,quem_pergunta,2,6,2,0,3,0,0,0,1,0
 Google,Lisboa e Vale do Tejo,telhados,base,3,6,3,0,0,0,3,0,0,0
+Google,Norte,canalizador,base,5,20,6,5,4,0,5,0,0,0
+Google,Norte,eletricista,base,5,27,7,1,5,0,7,7,0,0
 Google,Norte,eletricista,intencao,3,11,6,5,0,0,0,0,0,0
 Google,Norte,eletricista,quem_pergunta,2,10,5,4,0,0,1,0,0,0
+Google,Norte,limpezas,base,5,20,10,2,1,0,6,0,0,1
+Google,Norte,pintura,base,5,15,4,0,6,0,4,1,0,0
+Google,Norte,remodelações,base,5,15,6,1,4,0,2,2,0,0
 Google,Norte,remodelações,quem_pergunta,2,6,1,0,1,0,3,0,1,0
+Google,Norte,telhados,base,5,15,4,0,4,0,7,0,0,0
 Perplexity,Alentejo,canalizador,base,3,19,4,6,0,0,0,9,0,0
 Perplexity,Alentejo,eletricista,base,3,14,6,1,0,0,0,7,0,0
 Perplexity,Alentejo,limpezas,base,3,14,9,5,0,0,0,0,0,0
