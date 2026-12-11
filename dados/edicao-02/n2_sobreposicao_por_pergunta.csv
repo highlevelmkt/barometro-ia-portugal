@@ -23,11 +23,11 @@ Algarve,Faro,limpezas,3,11,3,1
 Algarve,Faro,pintura,3,8,1,0
 Algarve,Faro,remodelações,3,8,1,0
 Algarve,Faro,telhados,2,6,0,0
-Centro,Aveiro,canalizador,2,9,1,0
-Centro,Aveiro,eletricista,2,9,2,0
-Centro,Aveiro,limpezas,2,10,0,0
-Centro,Aveiro,pintura,2,5,1,0
-Centro,Aveiro,remodelações,2,7,0,0
+Centro,Aveiro,canalizador,3,14,2,1
+Centro,Aveiro,eletricista,3,18,3,0
+Centro,Aveiro,limpezas,3,10,5,0
+Centro,Aveiro,pintura,3,8,2,1
+Centro,Aveiro,remodelações,3,10,0,0
 Centro,Aveiro,telhados,3,8,1,0
 Centro,Castelo Branco,canalizador,3,11,2,1
 Centro,Castelo Branco,eletricista,3,11,2,0
@@ -35,11 +35,11 @@ Centro,Castelo Branco,limpezas,3,3,2,0
 Centro,Castelo Branco,pintura,3,8,1,0
 Centro,Castelo Branco,remodelações,3,7,2,0
 Centro,Castelo Branco,telhados,3,8,1,0
-Centro,Coimbra,canalizador,2,9,1,0
-Centro,Coimbra,eletricista,2,11,0,0
-Centro,Coimbra,limpezas,2,12,1,0
-Centro,Coimbra,pintura,2,5,1,0
-Centro,Coimbra,remodelações,2,8,0,0
+Centro,Coimbra,canalizador,3,13,3,1
+Centro,Coimbra,eletricista,3,16,3,0
+Centro,Coimbra,limpezas,3,13,6,0
+Centro,Coimbra,pintura,3,6,2,1
+Centro,Coimbra,remodelações,3,8,3,0
 Centro,Coimbra,telhados,3,7,2,0
 Centro,Guarda,canalizador,3,7,2,0
 Centro,Guarda,eletricista,3,13,1,0
@@ -47,17 +47,17 @@ Centro,Guarda,limpezas,3,8,4,1
 Centro,Guarda,pintura,3,8,0,0
 Centro,Guarda,remodelações,3,8,1,0
 Centro,Guarda,telhados,3,9,0,0
-Centro,Leiria,canalizador,2,13,0,0
+Centro,Leiria,canalizador,3,14,4,0
 Centro,Leiria,eletricista,3,13,4,1
-Centro,Leiria,limpezas,2,9,2,0
-Centro,Leiria,pintura,2,6,0,0
-Centro,Leiria,remodelações,2,6,0,0
+Centro,Leiria,limpezas,3,9,5,1
+Centro,Leiria,pintura,3,8,1,0
+Centro,Leiria,remodelações,3,7,2,0
 Centro,Leiria,telhados,3,8,1,0
-Centro,Viseu,canalizador,2,8,2,0
+Centro,Viseu,canalizador,3,11,2,1
 Centro,Viseu,eletricista,3,13,3,0
-Centro,Viseu,limpezas,2,10,2,0
-Centro,Viseu,pintura,2,6,0,0
-Centro,Viseu,remodelações,2,6,0,0
+Centro,Viseu,limpezas,3,12,2,2
+Centro,Viseu,pintura,3,8,1,0
+Centro,Viseu,remodelações,3,7,2,0
 Centro,Viseu,telhados,3,6,3,0
 Lisboa e Vale do Tejo,Lisboa,canalizador,3,8,1,1
 Lisboa e Vale do Tejo,Lisboa,eletricista,3,11,3,2

@@ -116,6 +116,7 @@ Uma linha por motor × região × ofício × variante.
 - `corridas`: respostas feitas;
 - `empresas`: recomendações;
 - as outras colunas contam as recomendações por `fonte_tipo` (ver acima).
+- Atenção: nas linhas Google · Centro (Aveiro, Coimbra, Leiria e Viseu), 18 das 24 respostas são da repetição de 11/12. Nessas o `fonte_tipo` foi inferido: diretório nas listas «Outras opções», site próprio quando o site aparece nas fontes, e ficha Google nos outros casos.
 
 Valores novos em relação ao n.º 1:
 - `ficha_bing`: ficha do Bing Places, só no Copilot;

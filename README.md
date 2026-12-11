@@ -23,15 +23,15 @@ Recolha a 29/10/2026, das 17:29 às 17:43 (hora de Lisboa). Foram 30 perguntas, 
 
 ## Edição n.º 2: o essencial
 
-Recolha de 24 a 28/11/2026 às 17:30 (Google, ChatGPT e Copilot, sem sessão), a 02/12/2026 (Perplexity, com sessão; ver «Limites»), a 04/12/2026 (ChatGPT no Norte) e a 10/12/2026 (Google no Norte). Cobre **6 ofícios**: o ChatGPT, o Google e o Copilot nas **18 capitais de distrito**, o Perplexity em **13** (falta o Norte): remodelações, eletricista, canalizador, pintura, telhados e limpezas. Há também variantes por língua (inglês, português do Brasil) e por intenção («barato», «urgente», «o melhor»).
+Recolha de 24 a 28/11/2026 às 17:30 (Google, ChatGPT e Copilot, sem sessão), a 02/12/2026 (Perplexity, com sessão; ver «Limites»), a 04/12/2026 (ChatGPT no Norte), a 10/12/2026 (Google no Norte) e a 11/12/2026 (Google em Aveiro, Coimbra, Leiria e Viseu, repetindo 18 pesquisas sem resposta a 24/11). Cobre **6 ofícios**: o ChatGPT, o Google e o Copilot nas **18 capitais de distrito**, o Perplexity em **13** (falta o Norte): remodelações, eletricista, canalizador, pintura, telhados e limpezas. Há também variantes por língua (inglês, português do Brasil) e por intenção («barato», «urgente», «o melhor»).
 
-- **Respostas:** 392 de 441 corridas previstas (89 %), com 1490 recomendações.
+- **Respostas:** 410 de 441 corridas previstas (93 %), com 1576 recomendações.
   - No Norte há ChatGPT, Google e Copilot; o Perplexity falhou (30 corridas, sem sessão).
-  - Há 19 pesquisas do Google sem resposta («Tente mais tarde»).
-- **As IAs concordam um pouco mais, mas pouco.** Nas 13 cidades com os três motores, cerca de 1 em 6 empresas (18 %) aparece em mais de um motor na mesma pergunta, e cerca de 1 em 30 (4 %) nos três. No n.º 1 era cerca de 1 em 10, e nenhuma nos três. No Alentejo a concordância chega a cerca de 3 em 10.
+  - Há 1 pesquisa do Google sem resposta («Tente mais tarde», Faro).
+- **As IAs concordam um pouco mais, mas pouco.** Nas 13 cidades com os três motores, cerca de 1 em 5 empresas (22 %) aparece em mais de um motor na mesma pergunta, e cerca de 1 em 20 (4,5 %) nos três. No n.º 1 era cerca de 1 em 10, e nenhuma nos três. No Alentejo a concordância chega a cerca de 3 em 10.
 - **O ChatGPT quase não muda.** Nas perguntas repetidas do n.º 1 (5 cidades), cerca de 8 em 10 empresas que recomendou agora já as tinha recomendado no fim de Outubro.
 - **O ChatGPT já recomenda empresas com nota baixa nas cidades pequenas.** Cerca de 1 em 4 recomendações tem nota abaixo de 4,5. Nas cidades do n.º 1 é cerca de 1 em 25. No Norte é cerca de 1 em 5, e no Porto nenhuma.
-- **O Resumo de IA do Google já é a regra nas 18 capitais.** Apareceu em 114 das 116 pesquisas que responderam (98 %). No Norte, o Google e o ChatGPT só coincidem em cerca de 1 em 7 empresas.
+- **O Resumo de IA do Google já é a regra nas 18 capitais.** Apareceu em 132 das 134 pesquisas que responderam (99 %; 98 % de todas as tentativas). No Norte, o Google e o ChatGPT só coincidem em cerca de 1 em 7 empresas.
 - **O Perplexity sem conta deixou de responder.** Falhou as 165 perguntas feitas sem sessão, entre 24/11 e 10/12. Com conta, cerca de metade das fontes que consulta são diretórios de orçamentos.
 - **O Copilot vive de fichas do Bing e de diretórios** (58 % e 41 %). Citou o site de uma empresa só 1 vez em 108.
 - **«Urgente» muda as respostas.** No ChatGPT, a pergunta com «urgente» leva-o a citar o site da própria empresa em cerca de 6 em 10 recomendações. Na pergunta normal quase nunca o faz.
@@ -79,7 +79,7 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 - **O Perplexity correu com sessão.**
   - Sem sessão, deixou de responder a partir de 24/11. As 105 perguntas foram refeitas a 02/12, com uma conta gratuita.
   - No n.º 1 correu sem sessão. Por isso, a comparação directa do Perplexity entre edições tem esta ressalva.
-- **O Google ficou sem resposta em 19 pesquisas** («Tente mais tarde»), 18 delas a 24/11. Contam como sem resposta, e não como «sem IA nesta cidade».
+- **O Google deu «Tente mais tarde» em 19 pesquisas**: 18 a 24/11 e 1 a 26/11. As 18 de 24/11 (Aveiro, Coimbra, Leiria e Viseu) foram repetidas a 11/12, entre as 13:00 e as 13:14, e todas responderam. Nessas 18, o tipo de fonte de cada empresa foi inferido. Falta Faro (telhados), que conta como sem resposta e não como «sem IA nesta cidade».
 - **Contagens aproximadas.** A sobreposição entre motores e a comparação com o n.º 1 usam o nome normalizado das empresas.
 - **Datas diferentes.**
   - O Perplexity é de 02/12, entre 6 e 8 dias depois dos outros motores.
@@ -92,7 +92,7 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 | Edição | Recolha | Estado |
 |---|---|---|
 | n.º 1 | 29/10/2026 | publicada (`v1.0.0`) |
-| n.º 2 | 24/11–10/12/2026 | preparada (`v2.0.0`), por publicar |
+| n.º 2 | 24/11–11/12/2026 | preparada (`v2.0.0`), por publicar |
 
 Cada edição sai numa release com o número da versão. As correcções ficam descritas na release e nunca apagam a versão anterior.
 
@@ -102,7 +102,7 @@ Cada edição sai numa release com o número da versão. As correcções ficam d
 
 Edição n.º 2 (o DOI é atribuído pelo Zenodo na release `v2.0.0`):
 
-> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 10/12/2026. Zenodo.
+> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 11/12/2026. Zenodo.
 
 Também em `CITATION.cff` (botão «Cite this repository» do GitHub).
 
@@ -116,4 +116,4 @@ Jornalistas e investigadores: https://www.highlevelmkt.com/imprensa · geral@hig
 
 Open data from the HLM Barometer, a study of which local businesses ChatGPT, Perplexity and Google's AI Overviews recommend in Portuguese cities. Edition 1 covers electricians and home renovation in Lisbon, Setúbal, Leiria, Porto and Aveiro: 30 logged-out queries on 29 Oct 2026, with 94 recommendations. Only 8 recommended businesses (9%) were named by two engines for the same query, and none by all three. Each engine relied on a different source: service-and-city pages for Google, map listings for ChatGPT and quote directories for Perplexity. Business names are replaced by anonymous IDs. Licence: CC BY 4.0. DOI: 10.5281/zenodo.23801213. Full report (Portuguese): https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
 
-Edition 2 (v2.0.0) covers 6 trades (renovation, electrician, plumber, painting, roofing, cleaning) in Google AI Overviews, ChatGPT, Perplexity and Copilot, collected 24 Nov to 10 Dec 2026: ChatGPT, Google and Copilot in all 18 district capitals, Perplexity in 13 (it failed in the North without a logged-in account). It has 392 answers and 1,490 recommendations. About 1 in 6 businesses was named by more than one engine, and about 1 in 30 by all three. ChatGPT barely changed in a month. Perplexity stopped answering logged-out users and was run with a free account. Edition 2 files are aggregates only.
+Edition 2 (v2.0.0) covers 6 trades (renovation, electrician, plumber, painting, roofing, cleaning) in Google AI Overviews, ChatGPT, Perplexity and Copilot, collected 24 Nov to 11 Dec 2026: ChatGPT, Google and Copilot in all 18 district capitals, Perplexity in 13 (it failed in the North without a logged-in account). It has 410 answers and 1,576 recommendations. About 1 in 5 businesses was named by more than one engine, and about 1 in 20 by all three. ChatGPT barely changed in a month. Perplexity stopped answering logged-out users and was run with a free account. Edition 2 files are aggregates only.
