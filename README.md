@@ -1,12 +1,12 @@
 # Barómetro HLM: quem as IAs recomendam na sua cidade
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23801213.svg)](https://doi.org/10.5281/zenodo.23801213)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25131833.svg)](https://doi.org/10.5281/zenodo.25131833)
 
 Dados abertos de um estudo da High Level Marketing (HLM). Quando alguém pede a uma IA uma empresa local, que empresas lhe aparecem? E de onde vem cada nome? Medimos isso no ChatGPT, no Perplexity, no Resumo de IA do Google e, desde o n.º 2, no Copilot (pesquisa do Bing), em cidades portuguesas.
 
 - **Relatório da edição n.º 2 (fonte principal):** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-11
 - **Relatório da edição n.º 1:** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
-- **DOI (Zenodo):** [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
+- **DOI (Zenodo):** [10.5281/zenodo.25131833](https://doi.org/10.5281/zenodo.25131833) (edição n.º 2) · [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
 - **Licença dos dados:** CC BY 4.0 (ver `LICENSE`). Pode usar, adaptar e republicar, desde que cite a fonte.
 - **Nomes de empresas:** não são publicados. Cada empresa tem um código anónimo.
 
@@ -101,9 +101,9 @@ Cada edição sai numa release com o número da versão. As correcções ficam d
 
 > High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 1* [Conjunto de dados]. Recolha de 29/10/2026. Zenodo. https://doi.org/10.5281/zenodo.23801213
 
-Edição n.º 2 (o DOI é atribuído pelo Zenodo na release `v2.0.0`):
+Edição n.º 2:
 
-> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 11/12/2026. Zenodo.
+> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 11/12/2026. Zenodo. https://doi.org/10.5281/zenodo.25131833
 
 Também em `CITATION.cff` (botão «Cite this repository» do GitHub).
 
