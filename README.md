@@ -97,7 +97,11 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 
 Cada edição sai numa release com o número da versão. As correcções ficam descritas na release e nunca apagam a versão anterior.
 
-### Pré-registo do estudo dos factores (12/12/2026)
+### Verificação independente (12/12/2026)
+
+A contagem de empresas iguais entre IAs foi feita por dois avaliadores às cegas (acordo de 99,9 % em 4 099 pares de nomes, kappa de Cohen 0,99), com um terceiro a desempatar os 2 casos de desacordo; as contas foram refeitas por um revisor independente a partir dos ficheiros deste repositório. Os 751 incluem uma pergunta (Faro, telhados) em que o Google não respondeu, marcada com `motores = 2` no CSV; sem ela, 745 empresas, 21,6 % em mais de uma IA e 3,9 % nas três. As conclusões não mudam.
+
+## Pré-registo do estudo dos factores (12/12/2026)
 
 Antes de recolher os dados confirmatórios, registámos as hipóteses e o plano de análise em [`preregisto/factores-n2.md`](preregisto/factores-n2.md): o que distingue as empresas que as IAs recomendam das que ficam de fora na mesma lista do Google Maps. Os ficheiros internos com nomes de empresas (não publicados) estão selados em [`preregisto/selos.sha256`](preregisto/selos.sha256): qualquer alteração posterior muda a impressão digital.
 
