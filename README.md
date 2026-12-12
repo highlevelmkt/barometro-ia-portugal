@@ -94,7 +94,7 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 | Edição | Recolha | Estado |
 |---|---|---|
 | n.º 1 | 29/10/2026 | publicada (`v1.0.0`) |
-| n.º 2 | 24/11–12/12/2026 | publicada (`v2.0.0`); corrigida (`v2.0.1`, 12/12/2026); Norte completo (`v2.1.0`, 12/12/2026) |
+| n.º 2 | 24/11–12/12/2026 | publicada (`v2.0.0`); corrigida (`v2.0.1`, 12/12/2026); Norte completo (`v2.1.0`, 12/12/2026; `v2.1.1` só corrige a ficha do Zenodo) |
 
 Cada edição sai numa release com o número da versão. As correcções ficam descritas na release e nunca apagam a versão anterior.
 
@@ -151,4 +151,4 @@ Jornalistas e investigadores: https://www.highlevelmkt.com/imprensa · geral@hig
 
 Open data from the HLM Barometer, a study of which local businesses ChatGPT, Perplexity and Google's AI Overviews recommend in Portuguese cities. Edition 1 covers electricians and home renovation in Lisbon, Setúbal, Leiria, Porto and Aveiro: 30 logged-out queries on 29 Oct 2026, with 94 recommendations. Only 8 recommended businesses (9%) were named by two engines for the same query, and none by all three. Each engine relied on a different source: service-and-city pages for Google, map listings for ChatGPT and quote directories for Perplexity. Business names are replaced by anonymous IDs. Licence: CC BY 4.0. DOI: 10.5281/zenodo.23801213. Full report (Portuguese): https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
 
-Edition 2 (v2.1.0) covers 6 trades (renovation, electrician, plumber, painting, roofing, cleaning) in all 18 district capitals with Google AI Overviews, ChatGPT and Perplexity (plus Copilot for 2 trades), collected 24 Nov to 12 Dec 2026 (the North's Perplexity queries on 12 Dec). It has 440 answers and 1,739 recommendations. Across the 18 capitals, 238 of 1,049 businesses (23%) were named by more than one engine, and 40 (3.8%, about 1 in 26) by all three (blind double-coded matching, kappa 0.99). ChatGPT barely changed in a month. Perplexity stopped answering logged-out users and was run with a free account. Edition 2 files are aggregates only.
+Edition 2 (v2.1.1) covers 6 trades (renovation, electrician, plumber, painting, roofing, cleaning) in all 18 district capitals with Google AI Overviews, ChatGPT and Perplexity (plus Copilot for 2 trades), collected 24 Nov to 12 Dec 2026 (the North's Perplexity queries on 12 Dec). It has 440 answers and 1,739 recommendations. Across the 18 capitals, 238 of 1,049 businesses (23%) were named by more than one engine, and 40 (3.8%, about 1 in 26) by all three (blind double-coded matching, kappa 0.99). ChatGPT barely changed in a month. Perplexity stopped answering logged-out users and was run with a free account. Edition 2 files are aggregates only.
