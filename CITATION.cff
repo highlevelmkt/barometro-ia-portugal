@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Se usar estes dados, cite-os assim. / If you use this dataset, please cite it as below."
 type: dataset
 title: "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2"
-version: "2.0.2"
+version: "2.1.0"
 date-released: 2026-12-12
 authors:
   - name: "High Level Marketing (HLM)"
@@ -16,11 +16,14 @@ authors:
 license: CC-BY-4.0
 url: "https://www.highlevelmkt.com/relatorios"
 repository-code: "https://github.com/highlevelmkt/barometro-ia-portugal"
-doi: "10.5281/zenodo.25136434"
+doi: "10.5281/zenodo.DOI_V21"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.DOI_V21"
+    description: "Edição n.º 2 (v2.1.0, Norte completo) no Zenodo"
+  - type: doi
     value: "10.5281/zenodo.25136434"
-    description: "Edição n.º 2 (v2.0.1) no Zenodo"
+    description: "Edição n.º 2 (v2.0.1, 13 capitais com 3 motores) no Zenodo"
   - type: doi
     value: "10.5281/zenodo.23801213"
     description: "Edição n.º 1 (v1.0.0) no Zenodo"
@@ -46,11 +49,11 @@ keywords:
   - Portugal
   - small businesses
 abstract: >-
-  Edição n.º 2: 410 respostas (de 441 previstas) do Resumo de IA do Google,
-  ChatGPT, Perplexity e Copilot a perguntas sobre 6 ofícios em capitais de
-  distrito portuguesas (18 no ChatGPT, no Google e no Copilot, 13 no
-  Perplexity), recolhidas de 24/11 a 11/12/2026, com variantes por língua e
+  Edição n.º 2: 440 respostas (de 441 previstas) do Resumo de IA do Google,
+  ChatGPT, Perplexity e Copilot a perguntas sobre 6 ofícios nas 18 capitais de
+  distrito portuguesas (Copilot só em 2 ofícios), recolhidas de 24/11 a
+  12/12/2026, com variantes por língua e
   intenção. Ficheiros agregados por motor, região, ofício e pergunta, sem
-  nomes nem códigos de empresas. No Norte falta o Perplexity, por falha
-  na recolha, e o Perplexity correu com sessão. A edição n.º 1 (v1.0.0,
+  nomes nem códigos de empresas. O Perplexity correu com sessão e, no
+  Norte, mais tarde (12/12). A edição n.º 1 (v1.0.0,
   29/10/2026) tem o DOI 10.5281/zenodo.23801213.

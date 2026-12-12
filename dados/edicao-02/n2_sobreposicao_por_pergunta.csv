@@ -77,33 +77,33 @@ Lisboa e Vale do Tejo,Setúbal,limpezas,3,13,2,1
 Lisboa e Vale do Tejo,Setúbal,pintura,3,6,2,0
 Lisboa e Vale do Tejo,Setúbal,remodelações,3,9,0,0
 Lisboa e Vale do Tejo,Setúbal,telhados,3,7,1,1
-Norte,Braga,canalizador,2,8,1,0
-Norte,Braga,eletricista,2,9,1,0
-Norte,Braga,limpezas,2,9,1,0
-Norte,Braga,pintura,2,6,0,0
-Norte,Braga,remodelações,2,4,2,0
-Norte,Braga,telhados,2,4,2,0
-Norte,Bragança,canalizador,2,8,0,0
-Norte,Bragança,eletricista,2,10,0,0
-Norte,Bragança,limpezas,2,6,1,0
-Norte,Bragança,pintura,2,5,1,0
-Norte,Bragança,remodelações,2,5,1,0
-Norte,Bragança,telhados,2,6,1,0
-Norte,Porto,canalizador,2,7,1,0
-Norte,Porto,eletricista,2,7,0,0
-Norte,Porto,limpezas,2,7,2,0
-Norte,Porto,pintura,2,6,0,0
-Norte,Porto,remodelações,2,6,0,0
-Norte,Porto,telhados,2,5,1,0
-Norte,Viana do Castelo,canalizador,2,7,0,0
-Norte,Viana do Castelo,eletricista,2,13,0,0
-Norte,Viana do Castelo,limpezas,2,7,2,0
-Norte,Viana do Castelo,pintura,2,6,0,0
-Norte,Viana do Castelo,remodelações,2,5,1,0
-Norte,Viana do Castelo,telhados,2,5,1,0
-Norte,Vila Real,canalizador,2,11,0,0
-Norte,Vila Real,eletricista,2,9,1,0
-Norte,Vila Real,limpezas,2,7,2,0
-Norte,Vila Real,pintura,2,5,1,0
-Norte,Vila Real,remodelações,2,5,1,0
-Norte,Vila Real,telhados,2,6,0,0
+Norte,Braga,canalizador,3,13,3,1
+Norte,Braga,eletricista,3,16,3,0
+Norte,Braga,limpezas,3,13,4,1
+Norte,Braga,pintura,3,7,3,0
+Norte,Braga,remodelações,3,6,3,1
+Norte,Braga,telhados,3,5,3,2
+Norte,Bragança,canalizador,3,14,1,0
+Norte,Bragança,eletricista,3,15,3,0
+Norte,Bragança,limpezas,3,8,4,1
+Norte,Bragança,pintura,3,8,1,0
+Norte,Bragança,remodelações,3,8,1,0
+Norte,Bragança,telhados,3,7,3,0
+Norte,Porto,canalizador,3,12,3,1
+Norte,Porto,eletricista,3,10,3,0
+Norte,Porto,limpezas,3,14,4,1
+Norte,Porto,pintura,3,10,0,0
+Norte,Porto,remodelações,3,8,1,0
+Norte,Porto,telhados,3,8,2,0
+Norte,Viana do Castelo,canalizador,3,17,3,0
+Norte,Viana do Castelo,eletricista,3,14,3,0
+Norte,Viana do Castelo,limpezas,3,10,3,0
+Norte,Viana do Castelo,pintura,3,9,0,0
+Norte,Viana do Castelo,remodelações,3,5,3,1
+Norte,Viana do Castelo,telhados,3,7,3,0
+Norte,Vila Real,canalizador,3,16,3,0
+Norte,Vila Real,eletricista,3,12,6,1
+Norte,Vila Real,limpezas,3,8,3,0
+Norte,Vila Real,pintura,3,8,1,0
+Norte,Vila Real,remodelações,3,9,2,1
+Norte,Vila Real,telhados,3,7,2,0

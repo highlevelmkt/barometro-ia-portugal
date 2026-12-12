@@ -124,7 +124,7 @@ Valores novos em relação ao n.º 1:
 
 ### `n2_sobreposicao_por_pergunta.csv`
 
-Perguntas base com Google, ChatGPT e Perplexity. O Copilot fica de fora. As 5 cidades do Norte entram só com Google (10/12) e ChatGPT (04/12), com `motores = 2`, porque não há Perplexity; o número «nos 3 motores» usa só as 13 outras cidades.
+Perguntas base com Google, ChatGPT e Perplexity. O Copilot fica de fora. Desde a v2.1 as 5 cidades do Norte entram com os 3 motores (Google 10/12, ChatGPT 04/12, Perplexity 12/12). A única linha com `motores = 2` é Faro, telhados (o Google não respondeu).
 
 | Coluna | O que é |
 |---|---|
@@ -133,11 +133,11 @@ Perguntas base com Google, ChatGPT e Perplexity. O Copilot fica de fora. As 5 ci
 | `em_2_motores_ou_mais` | Empresas recomendadas por 2 ou 3 motores. |
 | `nos_3_motores` | Empresas recomendadas pelos 3. |
 
-A igualdade entre empresas é aproximada: usa o nome normalizado, sem acentos nem palavras genéricas como o ofício ou a cidade.
+A igualdade entre empresas usa o nome normalizado, sem acentos nem palavras genéricas como o ofício ou a cidade, revisto à mão e verificado por dupla codificação às cegas (ver o README).
 
 ### `n2_comparacao_n1.csv`
 
-Cidades e ofícios do n.º 1 com dados no n.º 2: Aveiro, Leiria, Lisboa, Setúbal e Porto × remodelações e eletricista. O Porto tem ChatGPT (04/12) e Google (10/12); não tem perguntas base no Perplexity.
+Cidades e ofícios do n.º 1 com dados no n.º 2: Aveiro, Leiria, Lisboa, Setúbal e Porto × remodelações e eletricista. O Porto tem ChatGPT (04/12), Google (10/12) e, desde a v2.1, Perplexity (12/12).
 
 | Coluna | O que é |
 |---|---|
