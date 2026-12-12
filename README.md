@@ -1,12 +1,12 @@
 # Barómetro HLM: quem as IAs recomendam na sua cidade
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25136434.svg)](https://doi.org/10.5281/zenodo.25136434)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138096.svg)](https://doi.org/10.5281/zenodo.25138096)
 
 Dados abertos de um estudo da High Level Marketing (HLM). Quando alguém pede a uma IA uma empresa local, que empresas lhe aparecem? E de onde vem cada nome? Medimos isso no ChatGPT, no Perplexity, no Resumo de IA do Google e, desde o n.º 2, no Copilot (pesquisa do Bing), em cidades portuguesas.
 
 - **Relatório da edição n.º 2 (fonte principal):** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-11
 - **Relatório da edição n.º 1:** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
-- **DOI (Zenodo):** [10.5281/zenodo.25136434](https://doi.org/10.5281/zenodo.25136434) (edição n.º 2, v2.0.1) · [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
+- **DOI (Zenodo):** [10.5281/zenodo.25138096](https://doi.org/10.5281/zenodo.25138096) (edição n.º 2, v2.1.1, 18 capitais) · [10.5281/zenodo.25136434](https://doi.org/10.5281/zenodo.25136434) (v2.0.1, 13 capitais) · [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
 - **Licença dos dados:** CC BY 4.0 (ver `LICENSE`). Pode usar, adaptar e republicar, desde que cite a fonte.
 - **Nomes de empresas:** não são publicados. Cada empresa tem um código anónimo.
 
@@ -94,7 +94,7 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 | Edição | Recolha | Estado |
 |---|---|---|
 | n.º 1 | 29/10/2026 | publicada (`v1.0.0`) |
-| n.º 2 | 24/11–12/12/2026 | publicada (`v2.0.0`); corrigida (`v2.0.1`, 12/12/2026); Norte completo (`v2.1.0`, 12/12/2026; `v2.1.1` só corrige a ficha do Zenodo) |
+| n.º 2 | 24/11–12/12/2026 | publicada (`v2.0.0`); corrigida (`v2.0.1`, 12/12/2026); Norte completo (`v2.1.0`; `v2.1.1` só corrige a ficha do Zenodo, DOI 10.5281/zenodo.25138096) |
 
 Cada edição sai numa release com o número da versão. As correcções ficam descritas na release e nunca apagam a versão anterior.
 
@@ -137,7 +137,7 @@ As outras contas foram refeitas com um script independente e confirmam a v2.0.0:
 
 Edição n.º 2:
 
-> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 12/12/2026. Zenodo. https://doi.org/10.5281/zenodo.DOI_V21
+> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 12/12/2026. Zenodo. https://doi.org/10.5281/zenodo.25138096
 
 Também em `CITATION.cff` (botão «Cite this repository» do GitHub).
 
