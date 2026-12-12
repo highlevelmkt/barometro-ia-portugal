@@ -4,7 +4,8 @@
 
 Dados abertos de um estudo da High Level Marketing (HLM). Quando alguém pede a uma IA uma empresa local, que empresas lhe aparecem? E de onde vem cada nome? Medimos isso no ChatGPT, no Perplexity, no Resumo de IA do Google e, desde o n.º 2, no Copilot (pesquisa do Bing), em cidades portuguesas.
 
-- **Relatório (fonte principal):** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
+- **Relatório da edição n.º 2 (fonte principal):** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-11
+- **Relatório da edição n.º 1:** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
 - **DOI (Zenodo):** [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
 - **Licença dos dados:** CC BY 4.0 (ver `LICENSE`). Pode usar, adaptar e republicar, desde que cite a fonte.
 - **Nomes de empresas:** não são publicados. Cada empresa tem um código anónimo.
@@ -92,7 +93,7 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 | Edição | Recolha | Estado |
 |---|---|---|
 | n.º 1 | 29/10/2026 | publicada (`v1.0.0`) |
-| n.º 2 | 24/11–11/12/2026 | preparada (`v2.0.0`), por publicar |
+| n.º 2 | 24/11–11/12/2026 | publicada (`v2.0.0`) |
 
 Cada edição sai numa release com o número da versão. As correcções ficam descritas na release e nunca apagam a versão anterior.
 

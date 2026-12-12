@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2",
-  "description": "Edição n.º 2: 410 respostas (de 441 previstas) do Resumo de IA do Google, ChatGPT, Perplexity e Copilot (pesquisa do Bing) a perguntas sobre 6 ofícios (remodelações, eletricista, canalizador, pintura, telhados, limpezas) em capitais de distrito portuguesas (18 no ChatGPT, no Google e no Copilot, 13 no Perplexity), recolhidas de 24/11 a 11/12/2026, com variantes por língua (EN, PT-BR) e intenção (barato, urgente, o melhor). Ficheiros agregados por motor, região, ofício e pergunta, sem nomes nem códigos de empresas. Limites: no Norte falta o Perplexity (sem sessão pediu registo); o Perplexity correu com sessão (no n.º 1, sem sessão); 1 pesquisa do Google sem resposta. Edição n.º 1 (v1.0.0): https://doi.org/10.5281/zenodo.23801213",
+  "description": "Edição n.º 2: 410 respostas (de 441 previstas) do Resumo de IA do Google, ChatGPT, Perplexity e Copilot (pesquisa do Bing) a perguntas sobre 6 ofícios (remodelações, eletricista, canalizador, pintura, telhados, limpezas) em capitais de distrito portuguesas (18 no ChatGPT, no Google e no Copilot, 13 no Perplexity), recolhidas de 24/11 a 11/12/2026, com variantes por língua (EN, PT-BR) e intenção (barato, urgente, o melhor). Ficheiros agregados por motor, região, ofício e pergunta, sem nomes nem códigos de empresas. Limites: no Norte falta o Perplexity (sem sessão pediu registo); o Perplexity correu com sessão (no n.º 1, sem sessão); 1 pesquisa do Google sem resposta. Edição n.º 1 (v1.0.0): https://doi.org/10.5281/zenodo.23801213 Relatório (fonte principal): https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-11",
   "creators": [
     {
       "name": "Oliveira, Vinicius",
@@ -23,8 +23,13 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10",
+      "identifier": "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-11",
       "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10",
+      "relation": "references",
       "resource_type": "publication-report"
     },
     {
@@ -35,5 +40,5 @@
     }
   ],
   "version": "2.0.0",
-  "publication_date": "2026-12-11"
+  "publication_date": "2026-12-12"
 }

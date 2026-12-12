@@ -3,7 +3,7 @@ message: "Se usar estes dados, cite-os assim. / If you use this dataset, please 
 type: dataset
 title: "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2"
 version: "2.0.0"
-date-released: 2026-12-11
+date-released: 2026-12-12
 authors:
   - name: "High Level Marketing (HLM)"
     city: "São Domingos de Rana (Cascais)"
@@ -25,8 +25,11 @@ identifiers:
     value: "10.5281/zenodo.23801212"
     description: "Todas as versões no Zenodo (o DOI da v2.0.0 é atribuído na release)"
   - type: url
+    value: "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-11"
+    description: "Relatório da edição n.º 2 (fonte principal)"
+  - type: url
     value: "https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10"
-    description: "Relatório da edição n.º 1 (fonte principal)"
+    description: "Relatório da edição n.º 1"
 keywords:
   - dados abertos
   - inteligência artificial
