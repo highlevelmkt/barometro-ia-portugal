@@ -97,7 +97,11 @@ O esquema de cada ficheiro está em [`dados/LEIA-ME.md`](dados/LEIA-ME.md).
 
 Cada edição sai numa release com o número da versão. As correcções ficam descritas na release e nunca apagam a versão anterior.
 
-### Correcção v2.0.1 (12/12/2026)
+### Pré-registo do estudo dos factores (12/12/2026)
+
+Antes de recolher os dados confirmatórios, registámos as hipóteses e o plano de análise em [`preregisto/factores-n2.md`](preregisto/factores-n2.md): o que distingue as empresas que as IAs recomendam das que ficam de fora na mesma lista do Google Maps. Os ficheiros internos com nomes de empresas (não publicados) estão selados em [`preregisto/selos.sha256`](preregisto/selos.sha256): qualquer alteração posterior muda a impressão digital.
+
+## Correcção v2.0.1 (12/12/2026)
 
 Antes do envio à imprensa, revimos à mão todas as empresas que a regra automática dava como «a mesma» em motores diferentes (160 grupos nas 13 capitais com 3 motores e 27 no Norte), e procurámos também a mesma empresa com nomes diferentes. Só muda `n2_sobreposicao_por_pergunta.csv` (20 de 108 linhas):
 
