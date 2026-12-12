@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Se usar estes dados, cite-os assim. / If you use this dataset, please cite it as below."
 type: dataset
 title: "Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2"
-version: "2.0.0"
+version: "2.0.1"
 date-released: 2026-12-12
 authors:
   - name: "High Level Marketing (HLM)"
