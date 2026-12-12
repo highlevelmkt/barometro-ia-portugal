@@ -1,12 +1,12 @@
 # Barómetro HLM: quem as IAs recomendam na sua cidade
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25131833.svg)](https://doi.org/10.5281/zenodo.25131833)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25136434.svg)](https://doi.org/10.5281/zenodo.25136434)
 
 Dados abertos de um estudo da High Level Marketing (HLM). Quando alguém pede a uma IA uma empresa local, que empresas lhe aparecem? E de onde vem cada nome? Medimos isso no ChatGPT, no Perplexity, no Resumo de IA do Google e, desde o n.º 2, no Copilot (pesquisa do Bing), em cidades portuguesas.
 
 - **Relatório da edição n.º 2 (fonte principal):** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-11
 - **Relatório da edição n.º 1:** https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
-- **DOI (Zenodo):** [10.5281/zenodo.25131833](https://doi.org/10.5281/zenodo.25131833) (edição n.º 2) · [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
+- **DOI (Zenodo):** [10.5281/zenodo.25136434](https://doi.org/10.5281/zenodo.25136434) (edição n.º 2, v2.0.1) · [10.5281/zenodo.23801213](https://doi.org/10.5281/zenodo.23801213) (edição n.º 1). Todas as versões: [10.5281/zenodo.23801212](https://doi.org/10.5281/zenodo.23801212).
 - **Licença dos dados:** CC BY 4.0 (ver `LICENSE`). Pode usar, adaptar e republicar, desde que cite a fonte.
 - **Nomes de empresas:** não são publicados. Cada empresa tem um código anónimo.
 
@@ -116,7 +116,7 @@ As outras contas foram refeitas com um script independente e confirmam a v2.0.0:
 
 Edição n.º 2:
 
-> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 11/12/2026. Zenodo. https://doi.org/10.5281/zenodo.25131833
+> High Level Marketing (2026). *Barómetro HLM: quem as IAs recomendam na sua cidade, n.º 2* [Conjunto de dados]. Recolha de 24/11 a 11/12/2026. Zenodo. https://doi.org/10.5281/zenodo.25136434
 
 Também em `CITATION.cff` (botão «Cite this repository» do GitHub).
 
@@ -130,4 +130,4 @@ Jornalistas e investigadores: https://www.highlevelmkt.com/imprensa · geral@hig
 
 Open data from the HLM Barometer, a study of which local businesses ChatGPT, Perplexity and Google's AI Overviews recommend in Portuguese cities. Edition 1 covers electricians and home renovation in Lisbon, Setúbal, Leiria, Porto and Aveiro: 30 logged-out queries on 29 Oct 2026, with 94 recommendations. Only 8 recommended businesses (9%) were named by two engines for the same query, and none by all three. Each engine relied on a different source: service-and-city pages for Google, map listings for ChatGPT and quote directories for Perplexity. Business names are replaced by anonymous IDs. Licence: CC BY 4.0. DOI: 10.5281/zenodo.23801213. Full report (Portuguese): https://www.highlevelmkt.com/relatorios/barometro-ia-quem-as-ias-recomendam-2026-10
 
-Edition 2 (v2.0.0) covers 6 trades (renovation, electrician, plumber, painting, roofing, cleaning) in Google AI Overviews, ChatGPT, Perplexity and Copilot, collected 24 Nov to 11 Dec 2026: ChatGPT, Google and Copilot in all 18 district capitals, Perplexity in 13 (it failed in the North without a logged-in account). It has 410 answers and 1,576 recommendations. About 1 in 5 businesses was named by more than one engine, and about 1 in 25 by all three (v2.0.1, manually reviewed matching). ChatGPT barely changed in a month. Perplexity stopped answering logged-out users and was run with a free account. Edition 2 files are aggregates only.
+Edition 2 (v2.0.1) covers 6 trades (renovation, electrician, plumber, painting, roofing, cleaning) in Google AI Overviews, ChatGPT, Perplexity and Copilot, collected 24 Nov to 11 Dec 2026: ChatGPT, Google and Copilot in all 18 district capitals, Perplexity in 13 (it failed in the North without a logged-in account). It has 410 answers and 1,576 recommendations. About 1 in 5 businesses was named by more than one engine, and about 1 in 25 by all three (v2.0.1, manually reviewed matching). ChatGPT barely changed in a month. Perplexity stopped answering logged-out users and was run with a free account. Edition 2 files are aggregates only.

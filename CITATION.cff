@@ -16,11 +16,11 @@ authors:
 license: CC-BY-4.0
 url: "https://www.highlevelmkt.com/relatorios"
 repository-code: "https://github.com/highlevelmkt/barometro-ia-portugal"
-doi: "10.5281/zenodo.25131833"
+doi: "10.5281/zenodo.25136434"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25131833"
-    description: "Edição n.º 2 (v2.0.0) no Zenodo"
+    value: "10.5281/zenodo.25136434"
+    description: "Edição n.º 2 (v2.0.1) no Zenodo"
   - type: doi
     value: "10.5281/zenodo.23801213"
     description: "Edição n.º 1 (v1.0.0) no Zenodo"
