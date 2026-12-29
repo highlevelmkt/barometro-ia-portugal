@@ -114,6 +114,10 @@ O Perplexity do Norte (30 perguntas) foi recolhido a 12/12. Mudam só as linhas 
 | Em 2 ou mais motores | 161 (21,6 %) | 238 (22,7 %) |
 | Nos 3 motores | 29 (3,9 %, «1 em 25») | 40 (3,8 %, cerca de 1 em 26) |
 
+## Pré-registo da edição n.º 3 (29/12/2026)
+
+O método da edição n.º 3 está registado em [`preregisto/barometro-n3.md`](preregisto/barometro-n3.md), antes da recolha marcada para 12 a 16 de Janeiro de 2027. Os programas e os ficheiros internos estão selados em [`preregisto/selos-n3.sha256`](preregisto/selos-n3.sha256). Os dados da edição n.º 2 não mudaram: para os citar, continue a usar o DOI da v2.1.1.
+
 ## Pré-registo do estudo dos factores (12/12/2026)
 
 Antes de recolher os dados confirmatórios, registámos as hipóteses e o plano de análise em [`preregisto/factores-n2.md`](preregisto/factores-n2.md): o que distingue as empresas que as IAs recomendam das que ficam de fora na mesma lista do Google Maps. Os ficheiros internos com nomes de empresas (não publicados) estão selados em [`preregisto/selos.sha256`](preregisto/selos.sha256): qualquer alteração posterior muda a impressão digital.
