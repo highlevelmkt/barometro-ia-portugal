@@ -116,7 +116,7 @@ O Perplexity do Norte (30 perguntas) foi recolhido a 12/12. Mudam só as linhas 
 
 ## Pré-registo da edição n.º 3 (29/12/2026)
 
-O método da edição n.º 3 está registado em [`preregisto/barometro-n3.md`](preregisto/barometro-n3.md), antes da recolha marcada para 12 a 16 de Janeiro de 2027. Os programas e os ficheiros internos estão selados em [`preregisto/selos-n3.sha256`](preregisto/selos-n3.sha256). Os dados da edição n.º 2 não mudaram: para os citar, continue a usar o DOI da v2.1.1.
+O método da edição n.º 3 está registado em [`preregisto/barometro-n3.md`](preregisto/barometro-n3.md), antes da recolha marcada para 12 a 16 de Janeiro de 2027. DOI do pré-registo: [10.5281/zenodo.25753213](https://doi.org/10.5281/zenodo.25753213). Os programas e os ficheiros internos estão selados em [`preregisto/selos-n3.sha256`](preregisto/selos-n3.sha256). Os dados da edição n.º 2 não mudaram: para os citar, continue a usar o DOI da v2.1.1.
 
 ## Pré-registo do estudo dos factores (12/12/2026)
 
